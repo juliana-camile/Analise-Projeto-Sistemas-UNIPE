@@ -1,0 +1,11 @@
+PROJETO: CONTROLE DE CONTA DE LUZ (GABRIEL)
+1. REQUISITOS FUNCIONAIS (RF)
+RF01: O sistema deve permitir o cadastro de cada conta de luz com os campos: data da leitura, número da leitura, quantidade de Kw gasto, valor a pagar, data do pagamento e média de consumo.
+RF02: O sistema deve realizar a verificação automática do mês de menor consumo com base nos dados cadastrados.
+RF03: O sistema deve realizar a verificação automática do mês de maior consumo com base nos dados cadastrados.
+RF04: O sistema deve exibir uma lista de acompanhamento de todos os gastos registrados.
+
+2. REQUISITOS NÃO-FUNCIONAIS (RNF)
+RNF01: A aplicação deve ser desenvolvida utilizando a linguagem Python com o framework Streamlit.
+RNF02: Os dados devem ser apresentados em formato de tabela (planilha) para facilitar a visualização.
+RNF03: O sistema deve ser acessível via navegador web
